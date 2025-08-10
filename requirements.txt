@@ -1,0 +1,7 @@
+ray[rllib]
+pettingzoo[classic,mpe]
+supersuit
+torch
+numpy
+boto3
+gitpython

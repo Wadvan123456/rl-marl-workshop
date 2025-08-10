@@ -1,0 +1,8 @@
+__pycache__/
+.env
+venv/
+*.pyc
+*.pth
+*.pt
+ray_results/
+.DS_Store
